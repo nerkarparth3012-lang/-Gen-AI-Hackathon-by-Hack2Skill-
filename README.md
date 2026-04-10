@@ -1,3 +1,6 @@
+Deployment Link - https://cruxia-frontend-884586539269.us-central1.run.app/
+
+
 # Cruxia Workspace
 
 > A workspace for task planning, scheduling, note capture, and voice-guided Pomodoro focus sessions.
